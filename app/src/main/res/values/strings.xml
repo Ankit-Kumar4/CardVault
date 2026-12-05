@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CardVault</string>
+    <string name="autofill_service_label">CardVault</string>
+
+    <string name="card_meta">Expires %1$s · %2$s</string>
+    <string name="unlock_title">Unlock CardVault</string>
+    <string name="unlock_subtitle">Confirm it\'s you to see your cards</string>
+    <string name="close">Close</string>
+    <string name="vault_unreadable">Your saved cards could not be decrypted on this device. They were encrypted with a key that is gone (for example after a reinstall).</string>
+    <string name="autofill_off">Autofill is off. Tap here to turn on CardVault autofill.</string>
+
+    <string name="delete_card_title">Delete card?</string>    <string name="delete_card_message">Remove %1$s from the vault?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="wipe_title">Delete all cards?</string>
+    <string name="wipe_message">This permanently removes every card from the vault.</string>
+
+    <string name="add_card">Add card</string>
+    <string name="edit_card">Edit card</string>
+    <string name="title_cards">Cards</string>
+    <string name="theme_toggle">Switch light or dark theme</string>
+    <string name="add_a_card">Add a card</string>
+    <string name="save_card">Save card</string>
+    <string name="try_again">Try again</string>
+    <string name="empty_title">No cards yet</string>
+    <string name="empty_body">Add your first card and it will be offered whenever a checkout asks for one.</string>
+    <string name="cards_none">None saved</string>
+    <string name="cards_one">1 card saved</string>
+    <string name="cards_many">%1$d cards saved</string>
+    <string name="section_card">Card</string>
+    <string name="section_details">Details</string>
+    <string name="stack_hint">Tap a card to bring it forward · long-press to remove</string>
+    <string name="all_cards">All cards</string>
+    <string name="hide_all">Hide</string>
+    <string name="edit">Edit</string>
+    <string name="saved">Card saved</string>
+    <string name="bank_label">Bank</string>
+    <string name="bank_other">Other…</string>
+    <string name="save_failed">Could not save the card: %1$s</string>
+
+    <string name="diagnostics_title">Autofill diagnostics</string>
+    <string name="diagnostics_clear">Clear log</string>
+
+    <string name="scan_card">Scan card</string>
+    <string name="scan_button">Scan card with NFC</string>
+    <string name="scan_hint">Reads the number, expiry and name from the chip, and fills the bank from the card number. The CVV is not on the chip, so you still type it.</string>
+    <string name="hold_card">Waiting for a card…</string>
+    <string name="hold_card_title">Hold your card flat against the back of the phone</string>
+    <string name="hold_card_hint">Keep it still until it finishes. If nothing happens, slide the card slowly — the NFC antenna is usually near the camera.</string>
+    <string name="card_moved">Card moved out of range. Hold it still on the phone and it will retry.</string>
+    <string name="reading_card">Reading card…</string>
+    <string name="scanned">Card details filled in — add the CVV</string>
+    <string name="scanned_partial">Card number read — now add the expiry and CVV</string>
+    <string name="nfc_missing">This phone has no NFC reader.</string>
+    <string name="nfc_disabled">NFC is turned off. Enable it in Settings, then tap Try again.</string>
+    <string name="nfc_failed">Could not read this card.</string>
+
+    <string name="err_number">Enter a valid card number</string>
+    <string name="err_expiry">Enter expiry as MM/YY</string>
+    <string name="err_expired">That card has expired</string>
+    <string name="err_cvv">Enter the 3 or 4 digit security code</string>
+    <string name="err_holder">Enter the name printed on the card</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The autofill popup's surface theme does not reliably match the system night
+  mode (an OEM popup can be light while the system is dark), so the row carries
+  its own opaque surface. Text contrast is then guaranteed in every case.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="10dp" />
+    <solid android:color="#FFFFFF" />
+</shape>

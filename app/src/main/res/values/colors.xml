@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paper & ink -->
+    <color name="paper">#F6F4EF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#14161A</color>
+    <color name="ink_2">#4A4F55</color>
+    <color name="ink_3">#6E737A</color>
+    <color name="line">#E5E1D7</color>
+
+    <!-- One accent, used sparingly -->
+    <color name="accent">#14532D</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="soft_accent">#E7EEE7</color>
+    <color name="trace_bg">#F1EEE7</color>
+
+    <!-- Notice banner -->
+    <color name="amber_bg">#FDF3DC</color>
+    <color name="amber_ink">#7A5A12</color>
+    <color name="amber_line">#EBD9AE</color>
+
+    <!-- Floating glass header -->
+    <color name="glass_top">#F5FFFFFF</color>
+    <color name="glass_bottom">#D6FFFFFF</color>
+    <color name="glass_stroke">#8CFFFFFF</color>
+    <color name="icon_button_bg">#14000000</color>
+    <color name="action_delete_bg">#FBE9E7</color>
+    <color name="action_delete_text">#B3261E</color>
+
+    <!-- Scheme colours for the chip -->
+    <color name="brand_visa">#1A1F71</color>
+    <color name="brand_mastercard">#C8102E</color>
+    <color name="brand_amex">#2E77BC</color>
+    <color name="brand_rupay">#097A49</color>
+    <color name="brand_discover">#E8590C</color>
+    <color name="brand_diners">#0079BE</color>
+    <color name="brand_jcb">#0E4C96</color>
+    <color name="brand_unionpay">#C8102E</color>
+    <color name="brand_unknown">#5B6067</color>
+
+    <!-- Autofill item: neutral, matches the system popup rather than the app -->
+    <color name="autofill_title_light">#1B1B1B</color>
+    <color name="autofill_subtitle_light">#5F6368</color>
+    <color name="autofill_title_dark">#EDEDED</color>
+    <color name="autofill_subtitle_dark">#A0A4A8</color>
+</resources>

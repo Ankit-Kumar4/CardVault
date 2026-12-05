@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#111316</color>
+    <color name="surface">#1A1D21</color>
+    <color name="ink">#ECEDEF</color>
+    <color name="ink_2">#B9BDC3</color>
+    <color name="ink_3">#8B9097</color>
+    <color name="line">#2A2E34</color>
+
+    <color name="accent">#6FD79B</color>
+    <color name="on_accent">#0E1B13</color>
+    <color name="soft_accent">#1E2A22</color>
+    <color name="trace_bg">#1E2126</color>
+
+    <color name="amber_bg">#2A2313</color>
+    <color name="amber_ink">#E8C98A</color>
+    <color name="amber_line">#3D3320</color>
+
+    <color name="glass_top">#F21B1E23</color>
+    <color name="glass_bottom">#D914171B</color>
+    <color name="glass_stroke">#26FFFFFF</color>
+    <color name="icon_button_bg">#1FFFFFFF</color>
+    <color name="action_delete_bg">#3A201D</color>
+    <color name="action_delete_text">#F2B8B5</color>
+
+    <color name="brand_visa">#8E9BE8</color>
+    <color name="brand_mastercard">#F27A86</color>
+    <color name="brand_amex">#7FB6EA</color>
+    <color name="brand_rupay">#6FCF9B</color>
+    <color name="brand_discover">#F09A62</color>
+    <color name="brand_diners">#6FB6E0</color>
+    <color name="brand_jcb">#7FA8DE</color>
+    <color name="brand_unionpay">#F27A86</color>
+    <color name="brand_unknown">#B9BDC3</color>
+</resources>

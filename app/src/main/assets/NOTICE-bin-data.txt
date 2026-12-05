@@ -1,0 +1,18 @@
+BIN data attribution
+--------------------
+The file bins_in.txt is derived from the open BIN/IIN dataset at
+https://github.com/Techbuddie-Solutions/binlist-data
+
+  "Open BIN/IIN dataset with provenance - issuing bank, scheme, type,
+   level and country for 458k card ranges."
+
+Licensed under Creative Commons Attribution 4.0 (CC BY 4.0).
+It is a merge of two CC BY 4.0 sources:
+  - iannuttall/binlist-data by Ian Nuttall
+  - venelinkochev/bin-list-data by Venelin Kochev
+
+Only rows with alpha_2 == "IN" are included, with issuer names
+normalised for display. The data is aggregated from public sources,
+is not licensed from any card network, and is not exhaustive.
+
+Charged under the same licence: redistribution must keep this notice.

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Suggestions for the Bank field; free text is also allowed. -->
+    <string-array name="banks">
+        <item>HDFC Bank</item>
+        <item>ICICI Bank</item>
+        <item>State Bank of India</item>
+        <item>Axis Bank</item>
+        <item>Kotak Mahindra Bank</item>
+        <item>Punjab National Bank</item>
+        <item>Bank of Baroda</item>
+        <item>Canara Bank</item>
+        <item>Union Bank of India</item>
+        <item>IndusInd Bank</item>
+        <item>Yes Bank</item>
+        <item>IDFC FIRST Bank</item>
+        <item>Federal Bank</item>
+        <item>RBL Bank</item>
+        <item>AU Small Finance Bank</item>
+        <item>Bank of Maharashtra</item>
+        <item>Indian Overseas Bank</item>
+        <item>Corporation Bank</item>
+        <item>IDBI Bank</item>
+        <item>HSBC</item>
+        <item>Standard Chartered</item>
+        <item>Citibank</item>
+        <item>American Express</item>
+    </string-array>
+</resources>
