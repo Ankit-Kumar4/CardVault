@@ -1,0 +1,15 @@
+# Gradle / build output
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Build outputs that are not meant to be versioned (the release APK is committed on purpose)
+*.aab
+app/release/

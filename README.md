@@ -4,7 +4,7 @@ A personal, sideload-only Android app that stores your credit cards locally and
 offers them as an **Android Autofill provider** whenever another app shows a
 card form.
 
-**APK:** `/home/ankit/Downloads/test/CardVault-debug.apk` (~6.8 MB, debug-signed)
+**Download:** [CardVault-debug.apk](https://github.com/Ankit-Kumar4/CardVault/raw/main/CardVault-debug.apk) (~6.9 MB, debug-signed) — copy to your phone and open it (see [Install](#install)).
 
 ---
 
@@ -67,11 +67,21 @@ a transaction, and cannot be used to pay.
 
 ## Install
 
+**Straight from the phone (easiest):** open
+[CardVault-debug.apk](https://github.com/Ankit-Kumar4/CardVault/raw/main/CardVault-debug.apk)
+in your phone's browser, download it, then tap the file. Android will ask you to
+allow *Install unknown apps* for the browser/Downloads app — accept, then tap
+**Install**. Requires Android 8.0 (API 26) or newer.
+
+**With adb (from a computer):**
+
 ```bash
-adb install -r /home/ankit/Downloads/test/CardVault-debug.apk
+adb install -r CardVault-debug.apk
 ```
 
-Or copy the APK to the phone and open it (allow "install unknown apps").
+> The APK is **debug-signed**, so Android/Play Protect may warn that the app is
+> from an unknown developer. That is expected for a sideload-only app. Do not
+> install it on a device you don't control.
 
 Then:
 
@@ -293,4 +303,3 @@ minSdk 26).
 - OCR fallback (ML Kit) for cards whose chip does not expose the PAN.
 - Per-fill biometric confirmation via `Dataset.setAuthentication`.
 - An allowlist of packages allowed to receive card data.
-# CardVault
